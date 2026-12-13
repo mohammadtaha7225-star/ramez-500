@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohammadtaha7225-star.github.io/ramez-500/sitemap.xml
